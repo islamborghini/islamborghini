@@ -1,11 +1,13 @@
 <h1 align="center">Islam Assanov</h1>
 <h3 align="center">The Full stack developer from San Francisco</h3>
 
-- 🛠️ I’m currently working on [LiveCaps](https://github.com/islamborghini/livecaps) - open-source speech transcription and translation application for conferences. 
+- 🛠️ I’m currently working on [LiveCaps](https://github.com/islamborghini/livecaps) - open-source speech transcription and translation application for conferences 
 
-- 🌱 I’m currently improving my skills in **Node.js, and Express.js**. Also I am doing my self-research on RAGs and AI automation.
+- 🌱 I’m currently improving my skills in **LangChain**
 
-- 🚀 I’m looking to collaborate on AI projects in **healthTech, edTech, and business assistance**. But if you have aby cool idea, let's catch up. 
+- 🧑🏻‍🔬 Also I am doing my independent research on RAGs and AI automation. Please check my [Medium](https://medium.com/@islamassanov66)
+
+- 🚀 I’m looking to collaborate on AI projects in **Health Tech, Fin Tech, and business assistance**. But if you have any cool idea you are passionate about, let's chat 
 
 - 👨‍💻 Check my website: [islamassanov.com](https://islamassanov.com)
 
@@ -41,8 +43,10 @@
 
 ### 🤝 Connect with Me
 
-<p align="left">
 <a href="https://linkedin.com/in/islamassanov" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" />
 </a>
-</p>
+<a href="mailto:islam@uni.minerva.edu" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
+</a>
+
