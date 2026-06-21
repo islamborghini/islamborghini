@@ -1,20 +1,21 @@
 <h1 align="center">Islam Assanov</h1>
-<h3 align="center">The Full stack developer from San Francisco</h3>
+<h3 align="center">AI Engineer and Researcher from San Francisco</h3>
 
-- 🛠️ I’m currently working on [LiveCaps](https://github.com/islamborghini/livecaps) - open-source speech transcription and translation application for conferences 
+- 🛠️ I’m currently working on [Cogni](https://github.com/islamborghini/cogni2) - a token-efficient context layer for coding agents
 
-- 🌱 I’m currently improving my skills in **LangChain**
+- 🌱 I’m currently improving my skills in **AI Safety**
 
-- 🧑🏻‍🔬 Also I am doing my independent research on RAGs and AI automation. Please check my [Medium](https://medium.com/@islamassanov66)
+- 🧑🏻‍🔬 Also I am doing my independent research on red teaming, evals, and bencmarks. Please check my [Medium](https://medium.com/@islamassanov66)
 
-- 🚀 I’m looking to collaborate on AI projects in **Health Tech, Fin Tech, and business assistance**. But if you have any cool idea you are passionate about, let's chat 
+- 🚀 I’m looking to collaborate on AI projects in **AI safety, infra, and benchmarks**. But if you have any cool idea you are passionate about, let's chat 
 
 - 👨‍💻 Check my website: [islamassanov.com](https://islamassanov.com)
 
 - 📫 Reach out to me by email: **islam@uni.minerva.edu**
 - Or my [Linkedin](https://www.linkedin.com/in/islamassanov)
----
 
+
+---
 ### 🧠 Languages and Tools
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
@@ -39,6 +40,7 @@
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=google-cloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 
+
 ---
 
 ### 🤝 Connect with Me
@@ -49,4 +51,6 @@
 <a href="mailto:islam@uni.minerva.edu" target="_blank">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
 </a>
+
+
 
