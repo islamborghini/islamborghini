@@ -1,22 +1,23 @@
 <h1 align="center">Islam Assanov</h1>
 <h3 align="center">AI Engineer and Researcher from San Francisco</h3>
 
-- 🛠️ I’m currently working on [Cogni](https://github.com/islamborghini/cogni2) - a token-efficient context layer for coding agents
+I study AI and Computer Science at Minerva University. I worked on an independent AI research on red-teaming, evals, and benchmarks. I have previously built my benchmark (check [GameBoy Eval](https://github.com/islamborghini/gameboy-eval)), replicated PAIR (check my [blog article](https://islamassanov.com/blog/how-i-jailbroke-llms)). Previously, I had 2 internships in SF and Taipei, won Cal Hacks, Cal Hack For Impact, Seoul AI Hackathon. 
 
-- 🌱 I’m currently improving my skills in **AI Safety**
+I am looking to colaborate on AI research and coding projects. I am particularly interested in infra, AI safety, and benchmarks. If you have an idea in mind, share it and we can make it happen.
 
-- 🧑🏻‍🔬 Also I am doing my independent research on red teaming, evals, and bencmarks. Please check my [Medium](https://medium.com/@islamassanov66)
+Check my website: [islamassanov.com](https://islamassanov.com)
 
-- 🚀 I’m looking to collaborate on AI projects in **AI safety, infra, and benchmarks**. But if you have any cool idea you are passionate about, let's chat 
+To reach out: 
 
-- 👨‍💻 Check my website: [islamassanov.com](https://islamassanov.com)
-
-- 📫 Reach out to me by email: **islam@uni.minerva.edu**
-- Or my [Linkedin](https://www.linkedin.com/in/islamassanov)
-
+<a href="https://linkedin.com/in/islamassanov" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:islam@uni.minerva.edu" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white"/>
+</a>
 
 ---
-### 🧠 Languages and Tools
+### My skills
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -43,14 +44,8 @@
 
 ---
 
-### 🤝 Connect with Me
 
-<a href="https://linkedin.com/in/islamassanov" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:islam@uni.minerva.edu" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" />
-</a>
+
 
 
 
