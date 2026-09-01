@@ -1,11 +1,12 @@
 <h1 align="center">Islam Assanov</h1>
 <h3 align="center">AI Engineer and Researcher from San Francisco</h3>
 
-I study AI and Computer Science at Minerva University. I worked on an independent AI research on red-teaming, evals, and benchmarks. I have previously built my benchmark (check [GameBoy Eval](https://github.com/islamborghini/gameboy-eval)), replicated PAIR (check my [blog article](https://islamassanov.com/blog/how-i-jailbroke-llms)). Previously, I had 2 internships in SF and Taipei, won Cal Hacks, Cal Hack For Impact, Seoul AI Hackathon. 
+I study AI and Computer Science at Minerva University. I have worked at Aster Labs (YC P26) this summer. Now I am diving deep into inference engineering. 
+Currently looking for the next opportunity in inference, LLMs, AI research, or software engineering. 
 
-I am looking to colaborate on AI research and coding projects. I am particularly interested in infra, AI safety, and benchmarks. If you have an idea in mind, share it and we can make it happen.
-
+If you want to discuss something about LLMs or other topics then feel free to reach out. </br></br>
 Check my website: [islamassanov.com](https://islamassanov.com)
+
 
 To reach out: 
 
@@ -17,7 +18,7 @@ To reach out:
 </a>
 
 ---
-### My skills
+### Some of my engineering skills
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
